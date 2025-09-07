@@ -1,0 +1,28 @@
+model_list:
+  # --- MODELOS LOCAIS (VIA OLLAMA) ---
+  - model_name: ollama/qwen3:14b-q4_K_M  
+    litellm_params:
+      model: ollama/qwen3:14b-q4_K_M  
+  
+  - model_name: ollama/mistral-nemo:12b-instruct-2407-q5_K_M
+    litellm_params:
+      model: ollama/mistral-nemo:12b-instruct-2407-q5_K_M
+
+  - model_name: ollama/phi4-reasoning:14b-q4_K_M
+    litellm_params:
+      model: ollama/phi4-reasoning:14b-q4_K_M
+
+  # --- MODELOS EXTERNOS (VIA API DO GOOGLE) ---
+  - model_name: gemini/gemini-2.5-pro 
+    litellm_params:
+      model: gemini/gemini-2.5-pro   
+      api_key: os.environ/GOOGLE_API_KEY  
+
+  - model_name: gemini/gemini-2.5-flash-lite 
+    litellm_params:
+      model: gemini/gemini-2.5-flash-lite    
+      api_key: os.environ/GOOGLE_API_KEY 
+# Configurações gerais do LiteLLM
+litellm_settings:
+  # Desativa a telemetria para privacidade
+  telemetry: False
