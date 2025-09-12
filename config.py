@@ -13,10 +13,10 @@ DOCS_DIRECTORY = "./docs"
 
 # -- Configurações dos Modelos de IA --
 # Modelo de embedding a ser usado. Robusto e ótimo para RAG.
-EMBEDDING_MODEL_NAME = "mxbai-embed-large"
+EMBEDDING_MODEL_NAME = "embeddinggemma:latest"
 
 # Modelo de LLM padrão a ser usado para gerar respostas.
-DEFAULT_LLM_MODEL = "gemini/gemini-1.5-pro-latest" # Usando o Gemini 1.5 Pro como padrão
+DEFAULT_LLM_MODEL = "gemini/gemini-2.5-pro" # Usando o Gemini 2.5 Pro como padrão
 
 # Endereço da API do LiteLLM Proxy
 LITELLM_API_BASE = "http://localhost:4000"
